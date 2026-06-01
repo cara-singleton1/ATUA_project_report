@@ -1,2 +1,2 @@
 # ATUA_project_report
-ATUA final project report
+Jupyter notebook of ATUA final project report.
